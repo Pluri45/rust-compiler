@@ -1,0 +1,1 @@
+/home/tola/Documents/RUST_PROGRAMMING/projects/hello_cargo/target/debug/hello_cargo: /home/tola/Documents/RUST_PROGRAMMING/projects/hello_cargo/src/helloworld.rs /home/tola/Documents/RUST_PROGRAMMING/projects/hello_cargo/src/main.rs
